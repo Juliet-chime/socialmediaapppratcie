@@ -1,0 +1,1 @@
+export const profileTabinationData = ['Photos','Videos','Saved']
